@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Capricho</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="logo">
+            <img src="logo.jpg" alt="Dulce Capricho">
+            <h1>Dulce Capricho</h1>
+        </div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Catálogo</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="#redes">Redes</a>
+
+            <div class="carrito-contenedor">
+                <button class="carrito-arriba" onclick="abrirCerrarCarrito()">🛒 <span id="contador-carrito">0</span></button>
+
+                <div id="mini-carrito" class="mini-carrito oculto">
+                    <h3>🛒 Tu carrito</h3>
+                    <div id="lista-mini-carrito"></div>
+                    <p class="mini-total">Total: <span id="mini-total">0</span> Bs</p>
+                    <button class="vaciar-mini" onclick="vaciarCarrito()">Vaciar carrito</button>
+                    <a href="#carrito" class="ver-carrito" onclick="abrirCerrarCarrito()">Ver carrito completo</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="inicio">
+            <h2>¡Bienvenidos a Dulce Capricho!</h2>
+            <p>Descubre nuestros deliciosos postres caseros, preparados con amor, dedicación y calidad.</p>
+            <a href="#productos" class="boton-inicio">Ver nuestros postres</a>
+        </section>
+
+        <section id="productos" class="catalogo">
+            <h2>🧁 Nuestro Catálogo</h2>
+            <p class="subtitulo">Delicias caseras para disfrutar y compartir.</p>
+            <div class="productos">
+                <article class="producto">
+                    <img src="heladito-leche.jpg" alt="Heladito de leche">
+                    <h3>Heladito de leche</h3>
+                    <p class="precio">1 Bs</p>
+                    <button onclick="agregarCarrito(1, this)">Agregar al carrito</button>
+                </article>
+                <article class="producto">
+                    <img src="heladito-chocolate.jpg" alt="Heladito de chocolate">
+                    <h3>Heladito de chocolate</h3>
+                    <p class="precio">2 Bs</p>
+                    <button onclick="agregarCarrito(2, this)">Agregar al carrito</button>
+                </article>
+                <article class="producto">
+                    <img src="arroz-leche.jpg" alt="Arroz con leche">
+                    <h3>Arroz con leche</h3>
+                    <p class="precio">3 Bs</p>
+                    <button onclick="agregarCarrito(3, this)">Agregar al carrito</button>
+                </article>
+                <article class="producto">
+                    <img src="flan.jpg" alt="Flan">
+                    <h3>Flan</h3>
+                    <p class="precio">3 Bs</p>
+                    <button onclick="agregarCarrito(4, this)">Agregar al carrito</button>
+                </article>
+                <article class="producto">
+                    <img src="Budin.jpg" alt="Budín">
+                    <h3>Budín</h3>
+                    <p class="precio">3 Bs</p>
+                    <button onclick="agregarCarrito(5, this)">Agregar al carrito</button>
+                </article>
+                <article class="producto">
+                    <img src="gelatina.jpg" alt="Gelatina">
+                    <h3>Gelatina</h3>
+                    <p class="precio">3 Bs</p>
+                    <button onclick="agregarCarrito(6, this)">Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="carrito" class="seccion-carrito">
+            <h2>🛒 Mi carrito de compras</h2>
+            <p class="subtitulo">Tu carrito está listo para ti.</p>
+            <div id="lista-carrito"></div>
+            <h3 class="total">Total: <span id="total">0</span> Bs</h3>
+            <button class="vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+        </section>
+
+        <section id="nosotros" class="nosotros">
+            <h2>Nosotros</h2>
+            <h3>Bienvenidos a Dulce Capricho</h3>
+            <p>Somos un emprendimiento familiar dedicado a la elaboración y venta de deliciosos productos de repostería, preparados con dedicación y mucho cariño.</p>
+            <h3>Nuestra misión</h3>
+            <p>Ofrecer productos de repostería de buena calidad, brindando sabores deliciosos y una atención agradable para satisfacer a nuestros clientes.</p>
+            <h3>Nuestra visión</h3>
+            <p>Ser un emprendimiento reconocido en nuestra ciudad por el sabor, la calidad y la dedicación en cada uno de nuestros productos.</p>
+            <p class="frase">“Endulza tu vida con Dulce Capricho” 💗</p>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>📞 Contáctanos</h2>
+            <p>📍 Trinidad - Beni, Bolivia</p>
+            <p>📱 74767335</p>
+            <p>📱 73963569</p>
+        </section>
+<section id="ubicacion" class="ubicacion">
+    <h2>Nuestra Ubicación</h2>
+    <p>📍 Trinidad - Av. 6 de Agosto</p>
+    <p>Barrio El Recreo</p>
+    <p>Código: 53FH+98F, Trinidad</p>
+    <p>Te esperamos en Dulce Capricho 🍮</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Av.+6+de+Agosto+Barrio+El+Recreo+Trinidad+Beni+Bolivia" target="_blank" rel="noopener" class="btn-llegar">📍 Cómo llegar</a>
+</section>
+<section id="redes" class="redes">
+    <h2>Síguenos en nuestras redes sociales</h2>
+    <p>Dulce Capricho</p>
+    <a href="https://www.tiktok.com/@dulce.capricho100" target="_blank" rel="noopener" class="btn-tiktok">TikTok</a>
+    <a href="https://www.facebook.com/share/1FdHLWjLy3/" target="_blank" rel="noopener" class="btn-facebook">Facebook</a>
+    <a href="https://www.instagram.com/dulce.capricho.tdd/" target="_blank" rel="noopener" class="btn-instagram">Instagram</a>
+</section>
+    </main>
+    <footer>
+        <p>© 2026 Dulce Capricho - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
